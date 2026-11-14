@@ -18,7 +18,7 @@ Stay curious
 - echoctf
   https://echoctf.red/profile/6286219
 - picoctf
-  https://learn.cylabacademy.org/profile
+  https://learn.cylabacademy.org/users/FOX404
 
 - 🎮: I enjoy Making and programming Minecraft Mods
 
