@@ -26,7 +26,7 @@ Stay curious
 ## 🛠️ My skill
 -**Programming:** ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 
-<img src="https://skillicons.dev/icons?i=html" alt="HTML5" width="80">          <img src="https://skillicons.dev/icons?i=css" alt="CSS3" width="80">    <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" width="80">
+<img src="https://skillicons.dev/icons?i=html" alt="HTML5" width="80">          <img src="https://skillicons.dev/icons?i=css" alt="CSS3" width="80">    <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" width="80"> <img src="https://img.shields.io/badge/CompTIA-Network%2B-C8202F?style=for-the-badge" alt="CompTIA Network+">
 
 
 -**Linux:** <img src="https://img.shields.io/badge/-Linux-black?style=for-the-badge&logo=linux&logoColor=FCC624" />
