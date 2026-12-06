@@ -25,7 +25,8 @@ Stay curious
 
 ## 🛠️ My skill
 -**Programming:** ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-<img src="https://shields.io" alt="HTML5 Badge" />
+
+<img src="https://skillicons.dev/icons?i=html" alt="HTML5" width="80">
 
 
 -**Linux:** <img src="https://img.shields.io/badge/-Linux-black?style=for-the-badge&logo=linux&logoColor=FCC624" />
