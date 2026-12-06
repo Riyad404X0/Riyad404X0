@@ -11,7 +11,6 @@ Stay curious
 ---
 
 ## 🚀 My Journey
-- 🐍 Python Developer
 - CTF player
 - Try hack me player 
   https://tryhackme.com/p/FOX404
@@ -26,6 +25,8 @@ Stay curious
 
 ## 🛠️ My skill
 -**Programming:** ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+<img src="https://shields.io" alt="HTML5 Badge" />
+
 
 -**Linux:** <img src="https://img.shields.io/badge/-Linux-black?style=for-the-badge&logo=linux&logoColor=FCC624" />
 -<p align="left">
