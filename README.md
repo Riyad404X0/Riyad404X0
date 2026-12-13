@@ -24,7 +24,9 @@ Stay curious
 ---
 
 ## 🛠️ My skill
--**Programming:** ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+-**Programming:**
+
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 
 <img src="https://skillicons.dev/icons?i=html" alt="HTML5" width="80">          <img src="https://skillicons.dev/icons?i=css" alt="CSS3" width="80">    <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" width="80"> 
 # network
