@@ -18,6 +18,8 @@ Stay curious
   https://echoctf.red/profile/6286219
 - picoctf
   https://learn.cylabacademy.org/users/FOX404
+-root-me ctf
+https://www.root-me.org/FOX-1167563?lang=en#5ba036d42dbdfaaa5dd3500c6b915dcd
 
 - 🎮: I enjoy Making and programming Minecraft Mods
 
